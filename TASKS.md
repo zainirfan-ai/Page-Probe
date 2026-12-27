@@ -4,7 +4,7 @@ Follow this order. The exact API fields and edge cases are in [PLAN.md](PLAN.md)
 
 ## 1. Add shared types and API error envelope
 
-- [ ] **Files:** create `lib/types.ts`; create `lib/api-errors.ts`.
+- [x] **Files:** create `lib/types.ts`; create `lib/api-errors.ts`.
 - **Steps:** add the request, result, broken-link, error-code, and response types from PLAN.md. Add a small helper that maps internal failures to the stable safe error envelope.
 - **Done when:** types match PLAN.md and client-facing errors contain no raw exception details.
 - **Test:** `npx tsc --noEmit` and `npm run lint`.
