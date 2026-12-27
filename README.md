@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PageProbe
 
-## Getting Started
+**Check your page SEO in seconds.**
 
-First, run the development server:
+PageProbe is a small web app for checking basic on-page SEO from a URL.
+
+## Version 1
+
+Planned checks: page title and character count, meta description and character count, H1 count and text, images missing an `alt` attribute, and broken links with HTTP status codes. These checks are planned; the current app is still the generated Next.js starter.
+
+The current repository has Next.js App Router, TypeScript, Tailwind CSS, and Cheerio installed. See [SPEC.md](SPEC.md) for exact behavior and [PLAN.md](PLAN.md) for architecture and API types.
+
+## Setup
+
+Requirements: Node.js and npm.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open <http://localhost:3000>. Available commands: `npm run lint`, `npm run build`, `npm run start`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Usage
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+When Version 1 is implemented, enter a public page URL and submit it. The app will return the checks listed above. No account is needed.
 
-## Learn More
+## Limitations
 
-To learn more about Next.js, take a look at the following resources:
+Version 1 analyzes publicly reachable HTML only. It does not run JavaScript in the target page, crawl a site, follow sitemap files, or guarantee that a reported link is broken for every visitor. Network protections and analysis limits are defined in [AGENTS.md](AGENTS.md) and [SPEC.md](SPEC.md).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Author
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Zain Irfan
